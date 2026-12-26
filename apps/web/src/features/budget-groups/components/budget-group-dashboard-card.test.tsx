@@ -51,9 +51,9 @@ describe("BudgetGroupDashboardCard", () => {
     expect(screen.getByText("113%")).toBeInTheDocument();
   });
 
-  it("colors a fully-funded goal/investment budget emerald", () => {
+  it("colors a fully-funded goal/investment budget with the positive token", () => {
     // Goal at 100% is unique vs the 50% total of this two-group dataset.
-    render(
+    const { container } = render(
       <BudgetGroupDashboardCard
         data={[
           {
@@ -78,6 +78,7 @@ describe("BudgetGroupDashboardCard", () => {
       />,
     );
     expect(screen.getByText("100%")).toHaveClass("text-positive");
+    expect(container.querySelector(".bg-positive")).not.toBeNull();
   });
 
   it("colors an empty/low goal/investment budget red", () => {
