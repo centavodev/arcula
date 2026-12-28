@@ -47,13 +47,24 @@ export function nextVersion(current: string, kind: ReleaseKind): string {
  */
 export const CHANGELOG: ChangelogEntry[] = [
   {
-    version: "0.4.2-beta.1",
+    version: "0.5.1-beta.1",
     date: "2026-12-28",
     items: [
       {
         type: "fixed",
         en: "Keyboard focus in the sidebar and the phone bottom navigation now shows the same ring as buttons, instead of the browser's default outline. It only appears when tabbing, not on mouse click.",
         pt: "O foco do teclado na barra lateral e na navegação inferior do celular agora mostra o mesmo anel dos botões, em vez do contorno padrão do navegador. Ele só aparece ao navegar com Tab, não ao clicar com o mouse.",
+      },
+    ],
+  },
+  {
+    version: "0.5.0-beta.1",
+    date: "2026-12-26",
+    items: [
+      {
+        type: "improved",
+        en: "Budget progress bars now use the same positive, warning and negative colours as the figures beside them, including in dark mode.",
+        pt: "As barras de progresso dos orçamentos agora usam as mesmas cores positivas, de alerta e negativas dos números ao lado delas, inclusive no modo escuro.",
       },
     ],
   },
