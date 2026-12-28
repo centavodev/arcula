@@ -104,4 +104,14 @@ describe("GlobalSearch", () => {
     await user.click(helpBtn);
     expect(push).toHaveBeenCalledWith("/learn");
   });
+
+  it("gives the search trigger the shared focus-visible ring", () => {
+    render(<GlobalSearchTrigger />);
+    expect(screen.getByRole("button", { name: /search/i })).toHaveClass(
+      "focus-visible:outline-hidden",
+      "focus-visible:ring-2",
+      "focus-visible:ring-inset",
+      "focus-visible:ring-ring",
+    );
+  });
 });

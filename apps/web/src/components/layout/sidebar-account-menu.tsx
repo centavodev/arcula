@@ -73,7 +73,7 @@ export function SidebarAccountMenu({
         // name is right there as text, and a raw email is a poor button label.
         aria-label={t("accountMenu")}
         className={cn(
-          "flex w-full items-center gap-2.5 rounded-md px-3 py-2 transition-colors hover:bg-accent",
+          "flex w-full items-center gap-2.5 rounded-md px-3 py-2 transition-colors hover:bg-accent focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring",
           !showLabels && "justify-center px-2",
         )}
         title={!showLabels ? userName : undefined}

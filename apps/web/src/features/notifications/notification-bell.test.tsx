@@ -109,4 +109,14 @@ describe("NotificationBell", () => {
     render(<NotificationBell />);
     expect(screen.getByText("9+")).toBeInTheDocument();
   });
+
+  it("gives the bell button the shared focus-visible ring", () => {
+    render(<NotificationBell />);
+    expect(screen.getByRole("button")).toHaveClass(
+      "focus-visible:outline-hidden",
+      "focus-visible:ring-2",
+      "focus-visible:ring-inset",
+      "focus-visible:ring-ring",
+    );
+  });
 });
