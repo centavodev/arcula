@@ -12,6 +12,10 @@ import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 import type { NavItem } from "./sidebar-nav";
 
+// Inset, so the ring is not cut off by the screen edges or the top border.
+const focusRing =
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring";
+
 type BottomNavSlot = { kind: "link"; item: NavItem } | { kind: "add" } | { kind: "more" };
 
 /** Five thumb-reach slots: two destinations, the quick-add FAB, one more destination, then "More". */
@@ -52,7 +56,10 @@ export function SidebarBottomNav({
               type="button"
               onClick={onQuickAdd}
               aria-label={t("quickAdd")}
-              className="flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 py-1.5 text-xs font-medium text-muted-foreground"
+              className={cn(
+                "flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 py-1.5 text-xs font-medium text-muted-foreground",
+                focusRing,
+              )}
             >
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-sm">
                 <Plus className="h-5 w-5" stroke={2.5} />
@@ -68,7 +75,10 @@ export function SidebarBottomNav({
               type="button"
               onClick={onOpenMore}
               aria-label={t("more")}
-              className="flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 px-0.5 py-2 text-center text-xs font-medium leading-tight text-muted-foreground"
+              className={cn(
+                "flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 px-0.5 py-2 text-center text-xs font-medium leading-tight text-muted-foreground",
+                focusRing,
+              )}
             >
               <span className="relative">
                 <More className="h-5 w-5" />
@@ -92,6 +102,7 @@ export function SidebarBottomNav({
             aria-current={isActive ? "page" : undefined}
             className={cn(
               "flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 px-0.5 py-2 text-center text-xs font-medium leading-tight transition-colors",
+              focusRing,
               isActive ? "text-primary" : "text-muted-foreground",
             )}
           >
