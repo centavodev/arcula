@@ -92,17 +92,17 @@ export function BudgetGroupDashboardCard({ data, income, groups, id, stillAvaila
 
             if (isSavings) {
               if (pct >= 100) {
-                indicatorClassName = "bg-emerald-600";
+                indicatorClassName = "bg-positive";
                 amountClassName = pctClassName = success;
               } else if (pct >= 50) {
-                indicatorClassName = "bg-amber-500";
+                indicatorClassName = "bg-warning";
                 pctClassName = "text-warning";
               } else {
-                indicatorClassName = "bg-red-600";
+                indicatorClassName = "bg-negative";
                 amountClassName = pctClassName = danger;
               }
             } else {
-              indicatorClassName = isOver ? "bg-red-600" : isClose ? "bg-amber-500" : undefined;
+              indicatorClassName = isOver ? "bg-negative" : isClose ? "bg-warning" : undefined;
               if (isOver) amountClassName = pctClassName = danger;
             }
 

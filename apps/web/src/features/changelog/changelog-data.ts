@@ -47,6 +47,17 @@ export function nextVersion(current: string, kind: ReleaseKind): string {
  */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: "0.5.0-beta.1",
+    date: "2026-12-26",
+    items: [
+      {
+        type: "improved",
+        en: "Budget progress bars now use the same positive, warning and negative colours as the figures beside them, including in dark mode.",
+        pt: "As barras de progresso dos orçamentos agora usam as mesmas cores positivas, de alerta e negativas dos números ao lado delas, inclusive no modo escuro.",
+      },
+    ],
+  },
+  {
     version: "0.4.1-beta.1",
     date: "2026-12-23",
     items: [
