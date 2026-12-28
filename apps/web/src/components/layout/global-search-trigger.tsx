@@ -13,7 +13,7 @@ export function GlobalSearchTrigger() {
     <button
       type="button"
       onClick={() => openSearch(true)}
-      className="flex w-full items-center gap-2 rounded-md border border-border bg-background px-3 py-2 text-sm text-muted-foreground hover:bg-accent"
+      className="flex w-full items-center gap-2 rounded-md border border-border bg-background px-3 py-2 text-sm text-muted-foreground hover:bg-accent focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
       aria-label={t("search")}
     >
       <Search className="h-4 w-4 shrink-0" />

@@ -154,7 +154,7 @@ describe("Sidebar", () => {
   it("gives sidebar and bottom-nav controls the shared focus-visible ring", () => {
     render(<Sidebar />);
     const ring = [
-      "focus-visible:outline-none",
+      "focus-visible:outline-hidden",
       "focus-visible:ring-2",
       "focus-visible:ring-inset",
       "focus-visible:ring-ring",
