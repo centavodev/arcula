@@ -151,6 +151,30 @@ describe("Sidebar", () => {
     expect(screen.getAllByText("Sam Doe").length).toBeGreaterThan(0);
   });
 
+  it("gives sidebar and bottom-nav controls the shared focus-visible ring", () => {
+    render(<Sidebar />);
+    const ring = [
+      "focus-visible:outline-none",
+      "focus-visible:ring-2",
+      "focus-visible:ring-inset",
+      "focus-visible:ring-ring",
+    ];
+    const [main] = screen.getAllByRole("navigation", { name: "Main navigation" });
+    const bottomNav = screen.getByRole("navigation", { name: "Quick navigation" });
+    const controls = [
+      within(main!).getByRole("link", { name: "Dashboard" }),
+      screen.getAllByRole("link", { name: /What's new/ })[0]!,
+      screen.getAllByRole("button", { name: "Account & settings" })[0]!,
+      within(bottomNav).getByRole("link", { name: "Dashboard" }),
+      within(bottomNav).getByRole("button", { name: /quick add/i }),
+      within(bottomNav).getByRole("button", { name: "More" }),
+    ];
+    for (const control of controls) {
+      expect(control).toHaveClass(...ring);
+      expect(control.className).not.toMatch(/(^|\s)focus:ring/);
+    }
+  });
+
   it("renders mobile bottom-nav More button", () => {
     render(<Sidebar />);
     expect(screen.getByLabelText("More")).toBeInTheDocument();
