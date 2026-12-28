@@ -13,7 +13,8 @@ import { cn } from "@/lib/utils";
 import type { NavItem } from "./sidebar-nav";
 
 // Inset, so the ring is not cut off by the screen edges or the top border.
-const focusRing = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring";
+const focusRing =
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring";
 
 type BottomNavSlot = { kind: "link"; item: NavItem } | { kind: "add" } | { kind: "more" };
 
