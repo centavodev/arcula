@@ -32,6 +32,8 @@ describe("dialog and sheet close buttons", () => {
       "pointer-coarse:size-11",
       "pointer-coarse:right-0.5",
       "pointer-coarse:top-0.5",
+      "pointer-coarse:focus-visible:ring-inset",
+      "pointer-coarse:focus-visible:ring-offset-0",
     );
   });
 
@@ -51,6 +53,8 @@ describe("dialog and sheet close buttons", () => {
       "pointer-coarse:size-11",
       "pointer-coarse:right-0.5",
       "pointer-coarse:top-0.5",
+      "pointer-coarse:focus-visible:ring-inset",
+      "pointer-coarse:focus-visible:ring-offset-0",
     );
   });
 });

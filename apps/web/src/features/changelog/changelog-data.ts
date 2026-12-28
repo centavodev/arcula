@@ -53,7 +53,7 @@ export const CHANGELOG: ChangelogEntry[] = [
       {
         type: "fixed",
         en: "The close button in dialogs and sheets is easier to tap: its touch area is now at least 24 pixels (44 on touch screens), with the icon in the same place.",
-        pt: "O botão de fechar em diálogos e painéis ficou mais fácil de tocar: a área de toque agora tem pelo menos 24 pixels (44 em telas de toque), com o ícone no mesmo lugar.",
+        pt: "O botão de fechar em diálogos e janelas ficou mais fácil de tocar: a área de toque agora tem pelo menos 24 pixels (44 em telas de toque), com o ícone no mesmo lugar.",
       },
     ],
   },
