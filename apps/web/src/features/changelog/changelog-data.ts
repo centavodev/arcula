@@ -47,13 +47,24 @@ export function nextVersion(current: string, kind: ReleaseKind): string {
  */
 export const CHANGELOG: ChangelogEntry[] = [
   {
-    version: "0.4.2-beta.1",
+    version: "0.5.1-beta.1",
     date: "2026-12-28",
     items: [
       {
         type: "fixed",
         en: "The close button in dialogs and sheets is easier to tap: its touch area is now at least 24 pixels (44 on touch screens), with the icon in the same place.",
         pt: "O botão de fechar em diálogos e painéis ficou mais fácil de tocar: a área de toque agora tem pelo menos 24 pixels (44 em telas de toque), com o ícone no mesmo lugar.",
+      },
+    ],
+  },
+  {
+    version: "0.5.0-beta.1",
+    date: "2026-12-26",
+    items: [
+      {
+        type: "improved",
+        en: "Budget progress bars now use the same positive, warning and negative colours as the figures beside them, including in dark mode.",
+        pt: "As barras de progresso dos orçamentos agora usam as mesmas cores positivas, de alerta e negativas dos números ao lado delas, inclusive no modo escuro.",
       },
     ],
   },
