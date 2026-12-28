@@ -11,9 +11,9 @@ import {
 import { Progress } from "@/components/ui/progress";
 
 const BAR_TONE_CLASS: Record<Exclude<BudgetBarTone, null>, string> = {
-  good: "bg-emerald-600",
-  warn: "bg-amber-500",
-  bad: "bg-red-600",
+  good: "bg-positive",
+  warn: "bg-warning",
+  bad: "bg-negative",
 };
 
 const REMAINING_CLASS: Record<BudgetRemainingState, string> = {
